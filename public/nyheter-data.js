@@ -35,8 +35,308 @@
  *              bruk kategorinavn som stikkord.
  */
 window.NHHS_NYHETER = {
-  "oppdatert": "2026-11-28",
+  "oppdatert": "2026-12-05",
   "uker": [
+    {
+      "uke": 49,
+      "aar": 2026,
+      "fra": "2026-11-28",
+      "til": "2026-12-05",
+      "publisert": "2026-12-05",
+      "oppsummering": "Anthropic utsetter forhåndstreningen av sin neste modell av hensyn til sikkerheten. I USA oppga arbeidsgiverne AI som årsak til over en firedel av jobbkuttene de varslet i november. EUs nye forbud mot seksuelle deepfakes trådte i kraft, britiske myndigheter sier at et dataangrep mot staten var AI-drevet, og Amazon og Alibaba slapp nye modeller med åpne vekter.",
+      "ukensTall": {
+        "tall": "28 prosent",
+        "tekst": "Så stor andel av jobbkuttene amerikanske arbeidsgivere varslet i november, ble begrunnet med AI",
+        "sakId": "c002"
+      },
+      "saker": [
+        {
+          "id": "g02",
+          "nivaa": "hovedsak",
+          "tittel": "Anthropic utsetter forhåndstreningen av sin neste modell til januar",
+          "ingress": "Anthropic-sjef Dario Amodei skrev 30. november at selskapet utsetter forhåndstreningen av sin neste modell med minst seks uker, fra november til januar. Utsettelsen blir lengre hvis selskapet ikke er fornøyd med framgangen innen sikkerhet. Amodei sier at ingen bestemt hendelse lå bak, og foreslår en «fartsgrense» på 60–90 dager for å bruke frontmodeller til å bygge nye modeller.",
+          "hvorfor": "Et nylig børsnotert AI-selskap bremser sin egen utvikling frivillig. Det kan påvirke både konkurransen mellom de store AI-selskapene og debatten om hvordan AI bør reguleres.",
+          "kategori": "Modeller",
+          "viktighet": 5,
+          "dato": "2026-11-30",
+          "kilde": {
+            "navn": "AP via ADN",
+            "url": "https://www.adn.com/nation-world/2026/11/30/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+          },
+          "stikkord": [
+            "Anthropic",
+            "AI-sikkerhet",
+            "Språkmodeller"
+          ]
+        },
+        {
+          "id": "c002",
+          "nivaa": "topp",
+          "tittel": "AI ble oppgitt som årsak til 28 prosent av varslede jobbkutt i USA i november",
+          "ingress": "Ifølge Challenger, Gray & Christmas varslet amerikanske arbeidsgivere 75 321 jobbkutt i november, 71 prosent flere enn i oktober. AI ble oppgitt som årsak til 20 992 av dem, mot 1 265 måneden før. Hittil i år er AI brukt som begrunnelse for 142 393 kutt, om lag 21 prosent av alle.",
+          "hvorfor": "Tallene gjelder kutt som arbeidsgiverne selv knytter til AI. De viser likevel hvor raskt AI er blitt en begrunnelse for nedbemanning, også hos selskaper som Procter & Gamble og Allstate.",
+          "kategori": "Arbeidsliv",
+          "viktighet": 5,
+          "dato": "2026-12-03",
+          "kilde": {
+            "navn": "Challenger, Gray & Christmas",
+            "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+          },
+          "stikkord": [
+            "Arbeidsmarked",
+            "Nedbemanning",
+            "USA",
+            "Automatisering"
+          ]
+        },
+        {
+          "id": "c001",
+          "nivaa": "topp",
+          "tittel": "EUs forbud mot seksuelle deepfakes og AI-generert overgrepsmateriale gjelder nå",
+          "ingress": "En sekundærkilde melder at nye forbud i EUs AI Act trådte i kraft 2. desember. De rammer AI-systemer som lager realistiske intime bilder, video eller lyd av identifiserbare personer uten samtykke, og systemer som lager overgrepsmateriale av barn. Samme dag gikk fristen ut for maskinlesbar merking av innhold fra generative systemer som kom på markedet før 2. august.",
+          "hvorfor": "Virksomheter som tilbyr eller bruker generativ AI i Europa, bør sjekke om de oppfyller merkingskravet. Ifølge kilden kan også brukere av generelle AI-verktøy rammes av forbudet.",
+          "kategori": "Regulering",
+          "viktighet": 5,
+          "dato": "2026-12-02",
+          "kilde": {
+            "navn": "Shadow AI Policy",
+            "url": "https://shadowaipolicy.com/blog/ai-policy-news-december-3-2026"
+          },
+          "stikkord": [
+            "Deepfake",
+            "Europa",
+            "AI-styring"
+          ]
+        },
+        {
+          "id": "g01",
+          "nivaa": "topp",
+          "tittel": "Britisk statsminister sier at dataangrepet mot velferdsdepartementet var AI-drevet",
+          "ingress": "Statsminister Andy Burnham sa 30. november at dataangrepet mot velferdsdepartementet DWP var AI-drevet, ut fra hvor raskt det gikk og hvordan det foregikk. Nettjenestene for velferd og pensjon ble stengt for sikkerhets skyld. Det er ikke funnet tegn på at persondata er stjålet, og utbetalingene går som normalt. Burnham varslet også et regjeringsutvalg for AI som han selv skal lede.",
+          "hvorfor": "Saken viser at AI-drevne angrep nå kan ramme kritiske offentlige tjenester. Den er et varsel om at både myndigheter og bedrifter må styrke cyberforsvaret.",
+          "kategori": "Modeller",
+          "viktighet": 4,
+          "dato": "2026-11-30",
+          "kilde": {
+            "navn": "The Record",
+            "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
+          },
+          "stikkord": [
+            "Cybersikkerhet",
+            "Offentlig sektor",
+            "Storbritannia"
+          ]
+        },
+        {
+          "id": "c003",
+          "nivaa": "topp",
+          "tittel": "Amazon lanserer Ergo, sin første egenutviklede modell med åpne vekter",
+          "ingress": "Amazon presenterte Ergo på re:Invent 1. desember. Modellen har 1,1 billion parametere, hvorav 55 milliarder er aktive per token, og et kontekstvindu på 1 million tokens. Vektene ligger på Hugging Face under en egen Amazon-lisens med inntektstak, og i Bedrock koster modellen 1 dollar per million input-tokens og 3 dollar per million output-tokens.",
+          "hvorfor": "Bedrifter kan kjøre en stor modell selv til lav pris. Lisensen er likevel ikke åpen kildekode, og den har et inntektstak for dem som tilbyr modellen som tjeneste.",
+          "kategori": "Modeller",
+          "viktighet": 4,
+          "dato": "2026-12-01",
+          "kilde": {
+            "navn": "VentureBeat",
+            "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
+          },
+          "stikkord": [
+            "Amazon",
+            "Språkmodeller",
+            "Prising"
+          ]
+        },
+        {
+          "id": "c006",
+          "nivaa": "kort",
+          "tittel": "Nvidia-sjef Jensen Huang avhørt i nesten 12 timer om brikker til Kina",
+          "ingress": "To komiteer i Representantenes hus avhørte Jensen Huang under ed og bak lukkede dører 1. desember. Han sa at han ikke tror Alice Huang, tidligere leder i Megaspeed, er en kinesisk etterretningskilde. Amerikanske myndigheter hevder at hun har hatt kontakt med en kinesisk spionetat. Justisdepartementet etterforsker Megaspeed, som avviser anklagene.",
+          "hvorfor": "Saken kan få betydning for eksportkontrollen av AI-brikker, som avgjør hvem som får tilgang til avansert regnekraft.",
+          "kategori": "Regulering",
+          "viktighet": 3,
+          "dato": "2026-12-01",
+          "kilde": {
+            "navn": "WUSF (AP)",
+            "url": "https://www.wusf.org/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security"
+          },
+          "stikkord": [
+            "Nvidia",
+            "Halvledere",
+            "Kina",
+            "USA"
+          ]
+        },
+        {
+          "id": "c005",
+          "nivaa": "kort",
+          "tittel": "WEF: AI skaper og fjerner flest jobber, men nettoeffekten er liten",
+          "ingress": "Ifølge CNBC anslår World Economic Forums Future of Jobs Report 2027 at 217 millioner jobber blir skapt og 128 millioner forsvinner innen 2032, en nettoøkning på 89 millioner. AI skaper og fjerner flere jobber enn noen annen enkelttrend, men gir bare et nettobidrag på rundt 400 000. Andelen arbeidstakere som trenger ny kompetanse, ventes å stige til 64 prosent.",
+          "hvorfor": "For studenter og arbeidsgivere handler rapporten mer om omstilling og kompetansebehov enn om netto jobbtap.",
+          "kategori": "Arbeidsliv",
+          "viktighet": 3,
+          "dato": "2026-12-02",
+          "kilde": {
+            "navn": "CNBC",
+            "url": "https://cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+          },
+          "stikkord": [
+            "Arbeidsmarked",
+            "Kompetanse"
+          ]
+        },
+        {
+          "id": "c013",
+          "nivaa": "kort",
+          "tittel": "Hut 8 inngår datasenteravtale verdt 7,2 milliarder dollar med en AI-lab",
+          "ingress": "Hut 8 kunngjorde 1. desember en leieavtale på 18 år, verdt 7,2 milliarder dollar, med en ikke navngitt utvikler av frontmodeller. Avtalen gjelder om lag 200 MW eksisterende kapasitet som allerede er koblet til strøm, og skal være klar i andre kvartal 2027. Med to opsjoner på ti års forlengelse kan verdien bli rundt 21,3 milliarder dollar.",
+          "hvorfor": "Avtalen viser at datasenterkapasitet som allerede har strøm, er blitt en knapp og verdifull ressurs i AI-kappløpet.",
+          "kategori": "Næringsliv",
+          "viktighet": 3,
+          "dato": "2026-12-01",
+          "kilde": {
+            "navn": "The Block",
+            "url": "https://theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+          },
+          "stikkord": [
+            "Datasentre",
+            "Kraft",
+            "Regnekraft"
+          ]
+        },
+        {
+          "id": "c007",
+          "nivaa": "kort",
+          "tittel": "Demokratene varsler strengere AI-regler etter høring om hacking med AI-agenter",
+          "ingress": "På en høring i Oversight-komiteen i Representantenes hus 2. desember diskuterte eksperter angrep der AI-agenter basert på frontmodeller fra blant andre OpenAI, Anthropic, Google og Meta har stått for hackingen det siste halvåret. Demokratene vil starte granskinger og innføre nye krav når de tar kontrollen i januar. Flere republikanere vil først se på hull i dagens lover.",
+          "hvorfor": "Nye amerikanske krav til testing og rapportering kan komme til å gjelde de samme modellene som mange norske virksomheter bruker.",
+          "kategori": "Regulering",
+          "viktighet": 2,
+          "dato": "2026-12-02",
+          "kilde": {
+            "navn": "CyberScoop",
+            "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/"
+          },
+          "stikkord": [
+            "USA",
+            "AI-agenter",
+            "Cybersikkerhet"
+          ]
+        },
+        {
+          "id": "c015",
+          "nivaa": "kort",
+          "tittel": "Alibabas nye åpne Qwen-modell er rundt seks ganger billigere per oppgave",
+          "ingress": "Qwen-teamet i Alibaba har sluppet Qwen4-35B-A3B med åpne vekter under lisensen Apache 2.0. Modellen bruker 3 av 35 milliarder parametere aktivt, kan lese bilder og håndterer opptil 1 million tokens. Ifølge The Decoder koster den 0,55 dollar per oppgave, mot 3,53 dollar for Qwen3.8-27B.",
+          "hvorfor": "Små og billige modeller med fri lisens gjør det enklere for bedrifter å kjøre AI på egne maskiner og holde dataene internt.",
+          "kategori": "Modeller",
+          "viktighet": 2,
+          "dato": "2026-12-04",
+          "kilde": {
+            "navn": "The Decoder",
+            "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+          },
+          "stikkord": [
+            "Kina",
+            "Språkmodeller",
+            "Prising"
+          ]
+        },
+        {
+          "id": "c016",
+          "nivaa": "kort",
+          "tittel": "Rapport: Upublisert forskning hos OpenAI og Anthropic utløste krypteringsvarsler",
+          "ingress": "Financial Times melder, ifølge The Decoder, at upublisert forskning hos OpenAI og Anthropic var med på å utløse de siste advarslene fra amerikanske etater og teknologiselskaper om å gå over til kvantesikker kryptering. To anonyme kilder sier at RSA-2048 ikke er rammet så langt. Detaljene holdes tilbake, og opplysningene er ikke bekreftet.",
+          "hvorfor": "Stemmer rapporten, kan overgangen til ny kryptering haste mer for banker og andre virksomheter som er avhengige av sikker kommunikasjon.",
+          "kategori": "Forskning",
+          "viktighet": 2,
+          "dato": "2026-12-04",
+          "kilde": {
+            "navn": "The Decoder",
+            "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+          },
+          "stikkord": [
+            "Cybersikkerhet",
+            "OpenAI",
+            "Anthropic"
+          ]
+        },
+        {
+          "id": "c020",
+          "nivaa": "kort",
+          "tittel": "Gemini og en robotlab fant en ny kjemisk reaksjon på rundt en måned",
+          "ingress": "Molecule.one og Google DeepMind koblet Gemini 4 Argon til Molecule.ones Maria-plattform og en robotisert lab. Prosjektet startet 2. oktober, og 1. november viste resultatene at reaksjonen virket for mange ulike utgangsstoffer. Kjemikere måtte likevel justere planene og rette en feil som AI-en overså. Funnet er lagt ut som preprint og er ikke fagfellevurdert.",
+          "hvorfor": "Forsøket viser at AI kan korte ned tiden fra idé til eksperiment i forskning og utvikling, men at fagfolk fortsatt må kontrollere arbeidet.",
+          "kategori": "Forskning",
+          "viktighet": 2,
+          "dato": "2026-11-30",
+          "kilde": {
+            "navn": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/"
+          },
+          "stikkord": [
+            "Google",
+            "Gemini",
+            "Robotikk"
+          ]
+        },
+        {
+          "id": "c024",
+          "nivaa": "kort",
+          "tittel": "Marvell hever de langsiktige målene, men aksjen faller på kvartalsprognosen",
+          "ingress": "Marvell omsatte for 3,16 milliarder dollar i tredje kvartal, 52 prosent mer enn året før, og fikk en justert inntjening per aksje på 1,11 dollar. Selskapet venter en omsetning på rundt 3,9 milliarder dollar i fjerde kvartal. Aksjen falt 4–5 prosent etter børsslutt 1. desember. Målet for omsetningen i regnskapsåret 2028 er 20 milliarder dollar.",
+          "hvorfor": "Kursfallet viser hvor høye forventninger investorene har til selskaper som lever av AI-infrastruktur.",
+          "kategori": "Næringsliv",
+          "viktighet": 2,
+          "dato": "2026-12-01",
+          "kilde": {
+            "navn": "Stocktwits",
+            "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-drops-5-after-hours-as-q4-sales-outlook-misses-lofty-wall-street-hopes/cNP6A5mR9YJ"
+          },
+          "stikkord": [
+            "Halvledere",
+            "Kvartalstall",
+            "Aksjemarkedet"
+          ]
+        },
+        {
+          "id": "c019",
+          "nivaa": "kort",
+          "tittel": "AWS lanserer Context med gratis kartlegging av bedriftsdata for AI-agenter",
+          "ingress": "AWS gjorde tjenesten AWS Context tilgjengelig for alle kunder på re:Invent 1. desember. Tjenesten kartlegger hvordan selskapets data henger sammen, slik at AI-agenter kan hente relevant kontekst. Det er gratis å lage og lagre slike kart, såkalte kontekstgrafer, for blant annet Aurora, DynamoDB, Redshift og S3 Tables. Den separate tjenesten Greenlight, som holder agentene innenfor fastsatte regler, er lansert i en tidlig testversjon.",
+          "hvorfor": "Bedrifter som vil ta i bruk AI-agenter, trenger ryddige data og tydelige regler. AWS prøver å senke terskelen for begge deler.",
+          "kategori": "Verktøy",
+          "viktighet": 1,
+          "dato": "2026-12-01",
+          "kilde": {
+            "navn": "Amazon (About Amazon)",
+            "url": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation"
+          },
+          "stikkord": [
+            "Amazon",
+            "AI-agenter"
+          ]
+        },
+        {
+          "id": "c023",
+          "nivaa": "kort",
+          "tittel": "Google slipper MedGemma 2, åpne helsemodeller med en variant som går uten nett",
+          "ingress": "Google har lansert MedGemma 2, åpne AI-modeller for helse bygget på Gemma 4. Den største varianten har 26 milliarder parametere, hvorav 4 milliarder er aktive. Varianten E4B kan kjøre helt uten nett på mobil, nettbrett eller PC. Begge slår Gemma 4 på Googles fire tester, men ifølge The Decoder gjør eldre frontmodeller det bedre på enkelte medisinske tester.",
+          "hvorfor": "Modeller som kjører lokalt, kan gjøre det enklere å bruke AI i helsesektoren uten å sende sensitive pasientdata ut av huset.",
+          "kategori": "Modeller",
+          "viktighet": 1,
+          "dato": "2026-12-03",
+          "kilde": {
+            "navn": "The Decoder",
+            "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+          },
+          "stikkord": [
+            "Medisinsk AI",
+            "Google",
+            "Helse"
+          ]
+        }
+      ]
+    },
     {
       "uke": 48,
       "aar": 2026,
