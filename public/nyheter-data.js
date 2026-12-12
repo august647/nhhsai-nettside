@@ -35,8 +35,306 @@
  *              bruk kategorinavn som stikkord.
  */
 window.NHHS_NYHETER = {
-  "oppdatert": "2026-12-05",
+  "oppdatert": "2026-12-12",
   "uker": [
+    {
+      "uke": 50,
+      "aar": 2026,
+      "fra": "2026-12-05",
+      "til": "2026-12-12",
+      "publisert": "2026-12-12",
+      "oppsummering": "Goldman Sachs vurderer å ansette færre juniorbankere fordi AI gjør transaksjonsarbeidet raskere, og det er ukens viktigste sak for finansstudenter. Broadcom meldte om kraftig vekst i salget av AI-brikker. EU utpekte AWS og Azure som portvoktere, og i USA er det lagt fram nye brikkerestriksjoner mot Kina. I Norge er Metas AI-agent Muse blitt tilgjengelig, og Datatilsynet advarer om personvernet.",
+      "ukensTall": {
+        "tall": "245 prosent",
+        "tekst": "Så mye økte Broadcoms inntekter fra AI-brikker i fjerde kvartal, til 22,3 milliarder dollar",
+        "sakId": "c002"
+      },
+      "saker": [
+        {
+          "id": "c001",
+          "nivaa": "hovedsak",
+          "tittel": "Goldman Sachs vurderer å ansette minst 10 prosent færre juniorbankere",
+          "ingress": "Goldman Sachs vurderer å ansette minst 10 prosent færre juniorbankere i året fordi AI-verktøy gjør transaksjonsarbeidet raskere, melder Bloomberg. Kuttet vil gjelde rådgivnings- og finansieringsteam. Ingen endelig beslutning er tatt, og utfallet avhenger av neste års transaksjonsmarked. Banken bruker blant annet AI-verktøy fra Anthropic, OpenAI, Alphabet og Microsoft.",
+          "hvorfor": "Juniorstillinger i investeringsbank er en vanlig vei inn i finansbransjen for NHH-studenter. Vurderingen viser hvordan AI kan snevre inn denne veien.",
+          "kategori": "Arbeidsliv",
+          "viktighet": 5,
+          "dato": "2026-12-11",
+          "kilde": {
+            "navn": "Yahoo Finance (Bloomberg)",
+            "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html"
+          },
+          "stikkord": [
+            "Bank",
+            "Nyutdannede",
+            "Rekruttering",
+            "Arbeidsmarked"
+          ]
+        },
+        {
+          "id": "c002",
+          "nivaa": "topp",
+          "tittel": "Broadcoms inntekter fra AI-brikker økte med 245 prosent",
+          "ingress": "Broadcom la 9. desember fram tall for fjerde kvartal i regnskapsåret 2026. Inntektene var 35,44 milliarder dollar, opp 97 prosent, og AI-brikkene sto for 22,3 milliarder dollar av dem. Ifølge SiliconANGLE har selskapet hevet AI-prognosen for regnskapsåret 2027 fra 115 til 125 milliarder dollar.",
+          "hvorfor": "Tallene viser hvor mye penger som fortsatt går til AI-infrastruktur. De er relevante for alle som følger halvlederbransjen og teknologiaksjer.",
+          "kategori": "Næringsliv",
+          "viktighet": 5,
+          "dato": "2026-12-09",
+          "kilde": {
+            "navn": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+          },
+          "stikkord": [
+            "Halvledere",
+            "Kvartalstall",
+            "Datasentre"
+          ]
+        },
+        {
+          "id": "g01",
+          "nivaa": "topp",
+          "tittel": "EU utpeker AWS og Microsoft Azure som portvoktere etter DMA",
+          "ingress": "EU-kommisjonen utpekte 8. desember Amazon Web Services og Microsoft Azure som portvoktere etter forordningen om digitale markeder (DMA). Det er første gang skytjenester får denne statusen, og selskapene har seks måneder på seg til å etterleve reglene. Amazon mener vedtaket er feil og vil anke.",
+          "hvorfor": "De fleste virksomheter bygger AI-satsingen sin på skytjenester. Reglene kan endre vilkårene europeiske kunder får hos de store leverandørene.",
+          "kategori": "Regulering",
+          "viktighet": 5,
+          "dato": "2026-12-08",
+          "kilde": {
+            "navn": "The Next Web",
+            "url": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma"
+          },
+          "stikkord": [
+            "Europa",
+            "Amazon",
+            "Microsoft"
+          ]
+        },
+        {
+          "id": "c005",
+          "nivaa": "topp",
+          "tittel": "Amerikansk lovforslag strammer inn eksporten av AI-brikker til Kina",
+          "ingress": "Den framforhandlede teksten til USAs forsvarslov for 2027 ble lagt fram 8. desember og er på over 4 000 sider. Den krever sporing av brikker for å hindre smugling og innfører lisensplikt for fjerntilgang til AI-brikker. Allierte skal også begrense salget av utstyr for brikkeproduksjon til Kina, blant annet ASMLs DUV-maskiner. Loven er ennå ikke vedtatt.",
+          "hvorfor": "Eksportreglene berører hele halvlederkjeden, også europeiske leverandører som ASML. De viser at rivaliseringen mellom USA og Kina om AI-teknologi blir skarpere.",
+          "kategori": "Regulering",
+          "viktighet": 4,
+          "dato": "2026-12-08",
+          "kilde": {
+            "navn": "American Bazaar",
+            "url": "https://americanbazaaronline.com/2026/12/09/us-house-to-vote-on-defense-bill-with-new-china-tech-curbs-following-nvidia-scandal-494272/"
+          },
+          "stikkord": [
+            "Halvledere",
+            "Kina",
+            "USA"
+          ]
+        },
+        {
+          "id": "c007",
+          "nivaa": "topp",
+          "tittel": "Metas AI-agent Muse er kommet til Norge, og Datatilsynet advarer",
+          "ingress": "Metas personlige AI-agent Muse er nå tilgjengelig i Norge, meldte Digi.no 11. desember. Agenten kan selv utføre oppgaver i apper og på nettsteder brukeren gir den tilgang til. Juridisk direktør Erlend Methi i Datatilsynet sier at en agent med tilgang til persondata i mange apper utfordrer personvernet på en helt ny måte.",
+          "hvorfor": "AI-agenter med bred tilgang til persondata reiser nye spørsmål for forbrukere. Det samme gjelder norske virksomheter som vurderer å ta i bruk slike verktøy.",
+          "kategori": "Norge",
+          "viktighet": 4,
+          "dato": "2026-12-11",
+          "kilde": {
+            "navn": "Digi.no",
+            "url": "https://www.digi.no/kunstig-intelligens/meta-muse-kan-kjenne-deg-uten-at-du-vet-det/7193564"
+          },
+          "stikkord": [
+            "Meta",
+            "AI-agenter",
+            "Personvern"
+          ]
+        },
+        {
+          "id": "c010",
+          "nivaa": "kort",
+          "tittel": "Wells Fargo varsler nye jobbkutt og viser blant annet til AI",
+          "ingress": "Wells Fargo-sjef Charlie Scharf varslet 9. desember flere jobbkutt, og noen ansatte mister jobben dagen etter jul. Han pekte på fortsatt store muligheter for effektivisering og sa at gevinsten av AI allerede er synlig. Banken hadde 194 369 ansatte ved utgangen av september, mot 205 198 ved utgangen av 2025.",
+          "hvorfor": "Storbankene tar AI i bruk i den daglige driften, og det de gjør kan gi en pekepinn for resten av finansbransjen.",
+          "kategori": "Arbeidsliv",
+          "viktighet": 3,
+          "dato": "2026-12-09",
+          "kilde": {
+            "navn": "Yahoo Finance (SF Chronicle)",
+            "url": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-signals-job-cuts-012201872.html"
+          },
+          "stikkord": [
+            "Bank",
+            "Nedbemanning",
+            "Arbeidsmarked"
+          ]
+        },
+        {
+          "id": "c004",
+          "nivaa": "kort",
+          "tittel": "Google ruller ut Gemini-agenten til virksomheter av alle størrelser",
+          "ingress": "Google startet 9. desember en trinnvis, global utrulling av Gemini-agenten til virksomheter av alle størrelser. Agenten ble først presentert i oktober. Den er bygd inn i Google Workspace og kan kobles til blant annet Microsoft 365, Salesforce og Slack. Den støtter også tredjepartsmodeller som Anthropics Claude.",
+          "hvorfor": "Utrullingen gjør AI-agenter tilgjengelige for flere bedrifter, også mindre virksomheter som bruker Google Workspace.",
+          "kategori": "Verktøy",
+          "viktighet": 3,
+          "dato": "2026-12-09",
+          "kilde": {
+            "navn": "RTTNews",
+            "url": "https://www.rttnews.com/3721929/google-launches-gemini-agent-with-expanded-ai.aspx?type=corp"
+          },
+          "stikkord": [
+            "Google",
+            "Gemini",
+            "AI-agenter"
+          ]
+        },
+        {
+          "id": "c012",
+          "nivaa": "kort",
+          "tittel": "New York Times saksøker SpaceXSI for bruk av avisens artikler i Grok",
+          "ingress": "New York Times saksøkte 7. desember SpaceX Super Intelligence (SpaceXSI), tidligere xAI, i en føderal domstol i San Francisco. Avisen hevder at Grok er trent på millioner av artikler uten tillatelse og gjengir innholdet ordrett. Den krever erstatning på flere milliarder dollar.",
+          "hvorfor": "Slike søksmål kan avgjøre hvordan AI-selskaper får bruke opphavsrettsbeskyttet innhold til trening.",
+          "kategori": "Regulering",
+          "viktighet": 3,
+          "dato": "2026-12-07",
+          "kilde": {
+            "navn": "Business Day (Reuters)",
+            "url": "https://www.businessday.co.za/world/americas/2026-12-08-new-york-times-sues-spacexsi-over-ai-copyright-use/"
+          },
+          "stikkord": [
+            "Søksmål",
+            "Opphavsrett"
+          ]
+        },
+        {
+          "id": "c016",
+          "nivaa": "kort",
+          "tittel": "Norske Sanna har passert 15 millioner kroner i årlige gjentakende inntekter",
+          "ingress": "Det norske AI-regnskapsselskapet Sanna har passert 15 millioner kroner i årlige gjentakende inntekter (ARR). Tallet ble oppgitt av daglig leder Petter Reistad og gjengitt av Dealroom. I oktober hentet selskapet 30 millioner kroner i en såkornrunde ledet av Skyfall Ventures og Alliance VC. ARR-tallet inkluderer en stor svensk avtale.",
+          "hvorfor": "Sanna viser at AI-baserte regnskapstjenester vokser i Norge. Det er relevant for studenter som sikter mot regnskap og revisjon.",
+          "kategori": "Norge",
+          "viktighet": 3,
+          "dato": "2026-12-09",
+          "kilde": {
+            "navn": "Dealroom",
+            "url": "https://dealroom.co/news/180254-ai-accountant-sanna-passes-nok-15m-arr-lands-big-swedish-deal/"
+          },
+          "stikkord": [
+            "Regnskap",
+            "Finansiering",
+            "Sverige"
+          ]
+        },
+        {
+          "id": "c008",
+          "nivaa": "kort",
+          "tittel": "Brad Smith i Microsoft ber Kongressen vedta en AI-lov innen første halvår 2027",
+          "ingress": "Microsoft-president Brad Smith la 8. desember fram forslag til AI-regulering i Washington. Han vil at den neste Kongressen vedtar en helhetlig AI-lov i løpet av sine første seks måneder. Forslagene omfatter lovfestede grenser for de farligste AI-egenskapene og sikkerhetsregler med offentlige evalueringer av avanserte grensemodeller.",
+          "hvorfor": "Når en av de største AI-leverandørene selv ber om regulering, kan det påvirke retningen på amerikansk AI-politikk.",
+          "kategori": "Regulering",
+          "viktighet": 2,
+          "dato": "2026-12-08",
+          "kilde": {
+            "navn": "Route Fifty",
+            "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417652/"
+          },
+          "stikkord": [
+            "Microsoft",
+            "AI-styring",
+            "USA"
+          ]
+        },
+        {
+          "id": "c014",
+          "nivaa": "kort",
+          "tittel": "Lovforslag i California vil begrense regnekraften til selvforbedrende AI",
+          "ingress": "Delstatssenator Josh Becker la 7. desember fram et lovforslag i California med støtte fra delstatens justisminister Rob Bonta. Forslaget skal begrense hvor stor andel av regnekraften de største AI-utviklerne kan bruke på å bygge stadig mer kapable etterfølgere. Utviklerne må også rapportere månedlig om hvordan regnekraften fordeles. Foreløpig er det bare et forslag.",
+          "hvorfor": "Forslaget viser at myndighetene begynner å vurdere direkte grenser for hvordan AI-labene bruker regnekraft.",
+          "kategori": "Regulering",
+          "viktighet": 2,
+          "dato": "2026-12-07",
+          "kilde": {
+            "navn": "San Francisco Standard",
+            "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+          },
+          "stikkord": [
+            "Regnekraft",
+            "AI-sikkerhet",
+            "USA"
+          ]
+        },
+        {
+          "id": "c006",
+          "nivaa": "kort",
+          "tittel": "Adobe-aksjen falt om lag 5,7 prosent etter en svakere prognose enn ventet",
+          "ingress": "Adobe hadde inntekter på 6,87 milliarder dollar i fjerde kvartal, opp 11 prosent, viste tallene som kom 9. desember. Prognosen på 27,9–28,1 milliarder dollar for regnskapsåret 2027 lå under analytikernes forventning på 29,05 milliarder, og aksjen falt om lag 5,7 prosent. AI-produktene ga inntekter på over 450 millioner dollar.",
+          "hvorfor": "Saken viser presset etablerte programvareselskaper er under for å skape vekst med AI.",
+          "kategori": "Næringsliv",
+          "viktighet": 2,
+          "dato": "2026-12-09",
+          "kilde": {
+            "navn": "StockAnalysis",
+            "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+          },
+          "stikkord": [
+            "Kvartalstall",
+            "Aksjemarkedet"
+          ]
+        },
+        {
+          "id": "c019",
+          "nivaa": "kort",
+          "tittel": "Kronikk: BI-forskere vil at Norge skal vurdere å bli med i EUs teknologifond",
+          "ingress": "I en kronikk i BI Business Review 7. desember ber professor Fabian Andsem Harang og førsteamanuensis Andreas Ravndal Kostøl regjeringen undersøke om Norge bør delta i EUs foreslåtte teknologifond. Fondet er på 50 milliarder euro og skal satse på blant annet AI og kvanteteknologi. Forfatterne gjentar også forslaget om å sette en liten del av Oljefondet i et europeisk AI-fond.",
+          "hvorfor": "Kronikken reiser spørsmålet om hvordan Norge kan finansiere og ta del i europeisk AI-utvikling.",
+          "kategori": "Norge",
+          "viktighet": 2,
+          "dato": "2026-12-07",
+          "kilde": {
+            "navn": "BI Business Review",
+            "url": "https://www.bi.no/forskning/business-review/articles/2026/12/lag-norsk-ki-fond--ta-pengene-med-til-brussel/"
+          },
+          "stikkord": [
+            "Europa",
+            "Finansiering",
+            "Formuesforvaltning"
+          ]
+        },
+        {
+          "id": "g02",
+          "nivaa": "kort",
+          "tittel": "AISI: Åpne Kimi K3.1 Pro på nivå med Claude Mythos 5 i cybertester",
+          "ingress": "Det britiske AI Security Institute meldte 8. desember at Kimi K3.1 Pro, en modell med åpne vekter fra Moonshot AI, gjorde det omtrent like godt som Anthropics Claude Mythos 5 i tre nye cybertestmiljøer. I en test med 23 trinn løste Kimi hele oppgaven i 3 av 10 forsøk, mot 2 av 10 for Mythos 5. AISI understreker at utvalget er lite.",
+          "hvorfor": "Resultatet tyder på at avanserte cyberferdigheter ikke lenger er forbeholdt lukkede modeller. Det bør virksomheter ta hensyn til i sikkerhetsarbeidet.",
+          "kategori": "Forskning",
+          "viktighet": 2,
+          "dato": "2026-12-08",
+          "kilde": {
+            "navn": "UK AI Security Institute",
+            "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+          },
+          "stikkord": [
+            "AISI",
+            "Cybersikkerhet",
+            "Anthropic"
+          ]
+        },
+        {
+          "id": "c009",
+          "nivaa": "kort",
+          "tittel": "Google lanserer bildemodellen Nano Banana 3 med redigerbare lag",
+          "ingress": "Google lanserte 8. desember Nano Banana 3, som selskapet kaller sin beste bildemodell hittil. Modellen kan dele et flatt bilde i lag for bakgrunn, objekter og tekst. Via API-et eller Flow kan den også levere lagdelte SVG-filer med redigerbar tekst. Bildene merkes med SynthID og C2PA.",
+          "hvorfor": "Redigerbare lag gjør AI-genererte bilder enklere å bruke i markedsføring og presentasjoner.",
+          "kategori": "Modeller",
+          "viktighet": 1,
+          "dato": "2026-12-08",
+          "kilde": {
+            "navn": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          },
+          "stikkord": [
+            "Google",
+            "Gemini"
+          ]
+        }
+      ]
+    },
     {
       "uke": 49,
       "aar": 2026,
