@@ -190,6 +190,22 @@ jobs:
             echo "::warning::Tokenet inneholder tegn som vanligvis ikke er med i et token (for eksempel anførselstegn eller likhetstegn)."
           fi
 
+      - name: Fjern den gamle utgaven av uka (overskriv)
+        if: steps.metode.outputs.metode == 'abonnement' && steps.uke.outputs.finnes == 'true' && env.OVERSKRIV == 'true'
+        run: |
+          # Claude avslutter uten å gjøre noe hvis uka finnes i datafila. Ved overskriving fjernes den derfor
+          # her (bare i kjøringens kopi). Endringen publiseres først når den nye utgaven er lagt inn.
+          python3 - <<'EOF'
+          import json, sys
+          sys.path.insert(0, 'verktoy')
+          import nyheter_verktoy as v
+          a = json.load(open('args.json', encoding='utf-8-sig'))
+          d = v.les()
+          d['uker'] = [w for w in d['uker'] if (w['uke'], w['aar']) != (a['uke'], a['aar'])]
+          v.skriv(d)
+          print('Fjernet uke %s %s fra datafila før ny utgave lages.' % (a['uke'], a['aar']))
+          EOF
+
       - name: Hent lagret arbeid fra forrige kjøring
         if: steps.metode.outputs.metode == 'abonnement'
         env:
