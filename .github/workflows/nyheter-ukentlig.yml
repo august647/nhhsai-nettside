@@ -101,6 +101,16 @@ jobs:
         run: |
           IDAG="$DATO"
           if [ -z "$IDAG" ]; then IDAG=$(TZ=Europe/Oslo date +%F); fi
+          # GitHub kan forsinke planlagte kjøringer med mange timer. Starter søndagsforsøket først
+          # etter midnatt (mandag eller senere, norsk tid), hører det fortsatt til helgen før.
+          # Uten dette lages neste ukes utgave for tidlig, og lørdagen etter hoppes over.
+          if [ "${{ github.event_name }}" = schedule ]; then
+            UKEDAG=$(TZ=Europe/Oslo date +%u)
+            if [ "$UKEDAG" -lt 6 ]; then
+              IDAG=$(TZ=Europe/Oslo date -d "-$UKEDAG days" +%F)
+              echo "Forsinket planlagt kjøring (ukedag $UKEDAG). Bruker søndag $IDAG." | tee -a "$GITHUB_STEP_SUMMARY"
+            fi
+          fi
           python3 verktoy/nyheter_verktoy.py neste-uke "$IDAG" --ut args.json
           python3 verktoy/nyheter_verktoy.py sjekk
           FINNES=$(python3 - <<'EOF'
