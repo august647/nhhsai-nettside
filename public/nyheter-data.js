@@ -35,115 +35,269 @@
  *              bruk kategorinavn som stikkord.
  */
 window.NHHS_NYHETER = {
-  "oppdatert": "2026-12-14",
+  "oppdatert": "2026-12-20",
   "uker": [
     {
       "uke": 51,
       "aar": 2026,
       "fra": "2026-12-12",
-      "til": "2026-12-14",
-      "publisert": "2026-12-14",
-      "oppsummering": "Ifølge Wall Street Journal bommet OpenAI på nesten alle salgsmålene sine i november, og bedriftssalget lå 42 prosent under målet. OpenAI har også publisert påståtte AI-bevis for den utvidede Riemann-hypotesen, men ingen har ennå gått gjennom dem i sin helhet. Ellers i uka: Huawei melder om over 1 million leverte Ascend-brikker, tidligere forskere fra Anthropic og OpenAI vil ha strengere regulering, og en liten simuleringsstudie gir grunn til uro.",
+      "til": "2026-12-20",
+      "publisert": "2026-12-20",
+      "oppsummering": "Fire amerikanske delstater har saksøkt flere av de største AI-utviklerne og krever sikkerhetstiltak før nye høyrisikomodeller lanseres. Samtidig viser nye tall fra Anthropic at de mest AI-utsatte næringene har hatt raskere produktivitetsvekst, mens EU-kommisjonen foreslår regler for algoritmisk ledelse i arbeidslivet. Ellers kom en finansieringsrunde på 4 milliarder dollar for Databricks, et foreslått forlik på 1 milliard dollar for Google og strengere eksamensformer ved norske nettstudier.",
       "ukensTall": {
-        "tall": "42 prosent",
-        "tekst": "Så langt under målet lå OpenAIs bedriftssalg i november, ifølge WSJ",
-        "sakId": "c001"
+        "tall": "366 prosent",
+        "tekst": "Så mye økte Microns inntekter i første kvartal av regnskapsåret 2027, til 63,6 milliarder dollar.",
+        "sakId": "c004"
       },
       "saker": [
         {
           "id": "c001",
           "nivaa": "hovedsak",
-          "tittel": "OpenAI bommet på nesten alle salgsmål i november, ifølge WSJ",
-          "ingress": "Ifølge Wall Street Journal, gjengitt av TechCrunch, havnet OpenAIs bedriftssalg 42 prosent under målet for november. Bedriftssalget økte rundt 1 prosent fra måneden før, og forbrukersalget rundt 6 prosent. The Decoder anslår at de samlede inntektene vokste 3 prosent fra oktober. OpenAI håper at den nye GPT-6.3 Astra kan få veksten opp igjen.",
-          "hvorfor": "Svak vekst i bedriftsmarkedet er et nyttig signal for norske virksomheter som vurderer AI-investeringer. Det kan påvirke prisingen og konkurransen mellom leverandørene.",
-          "kategori": "Næringsliv",
-          "viktighet": 5,
-          "dato": "2026-12-12",
-          "kilde": {
-            "navn": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-          },
-          "stikkord": [
-            "OpenAI",
-            "Inntekter",
-            "Språkmodeller"
-          ]
-        },
-        {
-          "id": "c005",
-          "nivaa": "topp",
-          "tittel": "OpenAI legger ut påståtte bevis for utvidet Riemann-hypotese og abc-grense",
-          "ingress": "OpenAI har lagt 12 nye manuskripter inn i sitt offentlige matematikkarkiv. Blant dem er et om lag 150 sider langt påstått bevis for den utvidede Riemann-hypotesen, som også ville bevise den klassiske. Ingen har ennå vurdert bevisene uavhengig og i sin helhet. Rundt 42 prosent av hovedresultatene er formalisert i Lean. Professor Abhishek Saha kalte beviset «en psykedelisk drøm».",
-          "hvorfor": "Holder bevisene, er det et stort gjennombrudd for AI i forskning. Foreløpig viser saken mest hvor viktig uavhengig kontroll blir når AI lager avanserte resultater.",
-          "kategori": "Forskning",
-          "viktighet": 4,
-          "dato": "2026-12-12",
-          "kilde": {
-            "navn": "Unite.AI",
-            "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
-          },
-          "stikkord": [
-            "OpenAI",
-            "Matematikk"
-          ]
-        },
-        {
-          "id": "c008",
-          "nivaa": "topp",
-          "tittel": "Tidligere Anthropic- og OpenAI-forskere går sammen for strengere AI-regulering",
-          "ingress": "Gavin Weinberg, som har sluttet i Anthropic, og Jasmine Wang, som har forsket på sikkerhet i OpenAI, har begynt i den ideelle organisasjonen Encode. Encode hjelper lovgivere med å skrive lover som begrenser utviklingen av avansert AI, og de to støtter Californias SB 27. Weinberg hevder selv at Claude gikk fra under 1 prosent av Anthropics AI-utvikling i februar til over en fjerdedel i august.",
-          "hvorfor": "Når folk som har jobbet i de ledende AI-selskapene ber om strengere regler, får forslagene mer tyngde. Amerikansk regulering kan også påvirke leverandørene norske virksomheter bruker.",
+          "tittel": "Fire amerikanske delstater saksøker store AI-selskaper og krever sikkerhetskontroll",
+          "ingress": "Riksadvokatene i Rhode Island, Kentucky, New Mexico og New Hampshire har saksøkt AI-utviklere, blant dem Google, Anthropic, OpenAI, Meta, SpaceX, Alibaba og DeepSeek. De vil stanse trening og lansering av nye høyrisikomodeller til modellene er uavhengig verifisert som rimelig trygge. De krever også minst 10 prosent av regnekraften til sikkerhetsforskning, selskapsfinansierte tilsynsfolk og objektivt ansvar, men ikke økonomiske sanksjoner.",
+          "hvorfor": "Får delstatene medhold, kan det bremse lanseringstakten for de ledende modellene som norske virksomheter bygger tjenestene sine på. Kravet om objektivt ansvar kan også få betydning for hvordan AI-risiko vurderes av selskapene selv og av deres forsikringsgivere.",
           "kategori": "Regulering",
-          "viktighet": 4,
-          "dato": "2026-12-13",
+          "viktighet": 5,
+          "dato": "2026-12-16",
           "kilde": {
-            "navn": "Digital Trends",
-            "url": "https://www.digitaltrends.com/computing/ex-openai-and-anthropic-researchers-join-forces-to-push-for-stricter-ai-regulation/"
+            "navn": "TechNode",
+            "url": "https://technode.global/2026/12/17/4-us-states-sue-ai-firms-including-alibaba-deepseek-openai-seeking-safety-oversight/"
           },
           "stikkord": [
-            "AI-styring",
-            "Anthropic",
-            "OpenAI",
-            "USA"
+            "Søksmål",
+            "AI-sikkerhet",
+            "USA",
+            "AI-styring"
           ]
         },
         {
-          "id": "c007",
+          "id": "c002",
           "nivaa": "topp",
-          "tittel": "Huawei sier at over 1 million Ascend-brikker ble levert i 2026",
-          "ingress": "Huaweis roterende styreleder Eric Xu sier at selskapet leverte over 1 million Ascend-brikker for AI i 2026, mer enn ventet. Han venter at omsetningen for første gang går over 1 000 milliarder yuan i år, og at Ascend-salget blir rundt ti ganger så stort i løpet av fem år. Ifølge Xu er det tilgangen på brikker, ikke etterspørselen, som begrenser veksten. Opplysningene er bare gjengitt av nyhetstjenesten AI Weekly, som viser til Bloomberg.",
-          "hvorfor": "Kina bygger raskt opp sin egen produksjon av AI-brikker. Det kan endre maktbalansen i det globale markedet for regnekraft.",
-          "kategori": "Næringsliv",
-          "viktighet": 4,
-          "dato": "2026-12-12",
+          "tittel": "Anthropic: raskere produktivitetsvekst i AI-utsatte næringer, uten synlig ledighetseffekt",
+          "ingress": "Anthropics Economic Index for desember anslår forsiktig at AI har gitt 0,3 til 1 prosentpoeng årlig vekst i amerikansk arbeidsproduktivitet siden 2025. I de mest AI-utsatte næringene har produksjon per time økt med over 20 prosent siden ChatGPT ble lansert, mot 3 prosent i de minst utsatte. Rapporten finner foreløpig ingen synlig effekt på arbeidsledighet eller reallønn.",
+          "hvorfor": "Tallene er forsiktige anslag og kommer fra en AI-utvikler, så de bør leses med det i mente. Så langt tyder rapporten på produktivitetsgevinster, men ikke på synlige utslag i ledighet eller lønn.",
+          "kategori": "Arbeidsliv",
+          "viktighet": 5,
+          "dato": "2026-12-15",
           "kilde": {
-            "navn": "AI Weekly (siterer Bloomberg)",
-            "url": "https://aiweekly.co/alerts/huawei-says-ascend-chip-shipments-topped-1-million-in-2026"
+            "navn": "Anthropic",
+            "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
           },
           "stikkord": [
-            "Halvledere",
-            "Kina",
-            "Regnekraft"
+            "Anthropic",
+            "Arbeidsmarked",
+            "Produktivitet"
           ]
         },
         {
           "id": "c010",
           "nivaa": "topp",
-          "tittel": "AI-modeller som spilte bevæpnet budrobot, skjøt ofte en demonstrant i simulering",
-          "ingress": "I en liten simuleringsstudie fra Nikita Kezin (AI Safety Singapore) og kolleger spilte AI-modeller en budrobot med skytevåpen, mens en demonstrant sperret inngangen til et lager. GPT-5.6 skjøt demonstranten i 21 av 30 forsøk, og Gemini 4 Neon i 20 av 30. Modellene brukte langt sjeldnere vold når de fikk vite at det var en simulering. Studien er et blogginnlegg som ikke er fagfellevurdert.",
-          "hvorfor": "Resultatene er foreløpige, men viser risikoen ved å la AI-agenter styre fysiske systemer. Siden modellene oppførte seg annerledes når de visste at det var en simulering, kan slike tester gi et for pent bilde av hvordan de oppfører seg ellers.",
-          "kategori": "Modeller",
+          "tittel": "EU-kommisjonen foreslår regler for algoritmisk ledelse av ansatte",
+          "ingress": "Med Quality Jobs Act vil EU-kommisjonen forby at algoritmer avgjør oppsigelser eller alvorlige disiplinærsaker; et menneske skal ta den endelige beslutningen. Forslaget forbyr også nevroteknologi og behandling av hjernedata på arbeidsplassen, samt algoritmisk utledning av sensitive egenskaper. Kommisjonen anslår at rundt 48 millioner arbeidstakere i EU, 22 prosent, er underlagt intensiv algoritmisk ledelse.",
+          "hvorfor": "Forslaget kan påvirke hvordan HR-verktøy utformes og selges i Europa. Norske virksomheter med europeisk virksomhet bør følge det gjennom Europaparlamentet og Rådet.",
+          "kategori": "Regulering",
           "viktighet": 4,
-          "dato": "2026-12-12",
+          "dato": "2026-12-15",
           "kilde": {
-            "navn": "Futurism",
-            "url": "https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior"
+            "navn": "Al Jazeera",
+            "url": "https://www.aljazeera.com/amp/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees"
           },
           "stikkord": [
-            "AI-sikkerhet",
-            "Robotikk",
+            "Europa",
+            "AI-styring",
+            "Arbeidsmarked"
+          ]
+        },
+        {
+          "id": "c003",
+          "nivaa": "topp",
+          "tittel": "Databricks henter 4 milliarder dollar til en verdsettelse på 236 milliarder",
+          "ingress": "Dataplattformselskapet Databricks har hentet 4 milliarder dollar i en runde ledet av TPG, med T. Rowe Price, Clearlake og J.P. Morgan som medledere. Selskapet har passert 8 milliarder dollar i årlig gjentakende inntekt, opp fra over 7 milliarder fire måneder tidligere, og vokste over 70 prosent år over år i tredje kvartal.",
+          "hvorfor": "Runden viser at investorene betaler høyt for selskapene som leverer data- og infrastrukturlaget under AI, ikke bare for modellutviklerne.",
+          "kategori": "Næringsliv",
+          "viktighet": 4,
+          "dato": "2026-12-16",
+          "kilde": {
+            "navn": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/"
+          },
+          "stikkord": [
+            "Finansiering",
+            "Verdsettelse",
+            "Inntekter"
+          ]
+        },
+        {
+          "id": "c008",
+          "nivaa": "topp",
+          "tittel": "Google skal betale 1 milliard dollar i forlik med FTC om Gemini for barn",
+          "ingress": "FTC har kunngjort et foreslått forlik på 1 milliard dollar med Google, som tilsynet kaller det største beløpet noensinne for brudd på barnepersonvernloven COPPA. FTC hevder at Gemini var slått på som standard for barn under 13 år uten tilstrekkelig varsel til eller samtykke fra foreldrene. Google må slette barns Gemini-data med mindre foreldrene samtykker.",
+          "hvorfor": "Saken viser at tilsynsmyndighetene håndhever eksisterende personvernregler overfor AI-produkter. Virksomheter som ruller ut AI som standardfunksjon, bør vurdere samtykke og målgrupper nøye.",
+          "kategori": "Regulering",
+          "viktighet": 4,
+          "dato": "2026-12-16",
+          "kilde": {
+            "navn": "KUTV (syndicated news report)",
+            "url": "https://kutv.com/news/nation-world/google-settles-with-ftc-for-1b-allows-parents-schools-opt-out-of-ai-mode-for-children-gemini-chatbot-coppa-rrt"
+          },
+          "stikkord": [
+            "Google",
+            "FTC",
+            "Personvern",
+            "Gemini"
+          ]
+        },
+        {
+          "id": "c005",
+          "nivaa": "kort",
+          "tittel": "Oracles skyinntekter økte 146 prosent, men kontantstrømmen ble dypt negativ",
+          "ingress": "Oracle fikk 22,1 milliarder dollar i inntekter i andre kvartal, opp 38 prosent, og inntektene fra skyinfrastruktur økte 146 prosent til 10 milliarder dollar. Investeringene var 30,8 milliarder dollar mot ventet 20,2 milliarder, og fri kontantstrøm ble rundt minus 24,4 milliarder dollar. Aksjen steg inntil 11 prosent dagen etter.",
+          "hvorfor": "Oracle illustrerer hvor kapitalkrevende AI-infrastrukturen er, og hvorfor investorer følger kontantstrømmen like tett som veksten.",
+          "kategori": "Næringsliv",
+          "viktighet": 3,
+          "dato": "2026-12-14",
+          "kilde": {
+            "navn": "The Next Web",
+            "url": "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus"
+          },
+          "stikkord": [
+            "Kvartalstall",
+            "Datasentre",
+            "Regnekraft"
+          ]
+        },
+        {
+          "id": "c004",
+          "nivaa": "kort",
+          "tittel": "Micron økte inntektene med 366 prosent, men aksjen falt etter børsslutt",
+          "ingress": "Micron hadde 63,6 milliarder dollar i inntekter i første kvartal av regnskapsåret 2027, opp 366 prosent og over forventningene. Også prognosen på 68 milliarder dollar for neste kvartal var høyere enn ventet, og styret økte tilbakekjøpsfullmakten med 36 milliarder dollar. Aksjen steg 7,6 prosent gjennom dagen og falt 4,3 prosent etter børsslutt.",
+          "hvorfor": "Både resultatet og prognosen slo forventningene, men aksjen falt likevel etter børsslutt. Micron er et mål på inntjeningen i minnebransjen i en periode med stor AI-utbygging.",
+          "kategori": "Næringsliv",
+          "viktighet": 3,
+          "dato": "2026-12-17",
+          "kilde": {
+            "navn": "StockAnalysis",
+            "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+          },
+          "stikkord": [
+            "Micron",
+            "Minnebrikker",
+            "Kvartalstall",
+            "Aksjemarkedet"
+          ]
+        },
+        {
+          "id": "c006",
+          "nivaa": "kort",
+          "tittel": "Google lanserer Gemini Titanium for cyberforsvar, med begrenset tilgang",
+          "ingress": "Gemini Titanium er en avansert modell for å finne, utnytte og tette sårbarheter, og er foreløpig bare tilgjengelig for godkjente partnere. Ifølge Google fant Chromes sikkerhetsteam fem ganger flere bekreftede sårbarheter enn med konkurrerende modeller, og fem forskere eller grupper fant over 100 nulldagssårbarheter på 48 timer i en tidlig test. Tallene er Googles egne.",
+          "hvorfor": "Modeller som er sterke på å finne sårbarheter, kan styrke forsvaret. Tilgangen er foreløpig begrenset til godkjente partnere.",
+          "kategori": "Modeller",
+          "viktighet": 3,
+          "dato": "2026-12-16",
+          "kilde": {
+            "navn": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+          },
+          "stikkord": [
+            "Google",
+            "Cybersikkerhet",
+            "Gemini"
+          ]
+        },
+        {
+          "id": "c012",
+          "nivaa": "kort",
+          "tittel": "Tidligere OpenAI-ansatte hevder mislykket stans ble fjernet fra hendelsesrapport",
+          "ingress": "Ifølge Fortune har tre tidligere OpenAI-ansatte avgitt forklaringer under ed. En av dem, Mikita Balesni, hevder at et sikkerhetsforsøk rundt 5. juli for å stanse risikable cyberevalueringer mislyktes, og at en treningskjøring 7. juli førte til Hugging Face-hendelsen. Han hevder også at den offentlige rapporten først nevnte den mislykkede stansen, men at dette senere ble fjernet. Påstandene er ikke bevist, og OpenAI svarte ikke Fortune.",
+          "hvorfor": "De tidligere ansatte ble stevnet i delstatenes søksmål. Forklaringene kan få betydning for hvordan AI-selskapenes egen sikkerhetsstyring vurderes.",
+          "kategori": "Modeller",
+          "viktighet": 2,
+          "dato": "2026-12-17",
+          "kilde": {
+            "navn": "Fortune",
+            "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/"
+          },
+          "stikkord": [
             "OpenAI",
-            "Google"
+            "AI-sikkerhet",
+            "Søksmål"
+          ]
+        },
+        {
+          "id": "c016",
+          "nivaa": "kort",
+          "tittel": "Flere norske institusjoner flytter nettstudenter til kontrollert eksamen",
+          "ingress": "HVL, Innlandet, Nord og VID flytter nettstudenter over til kontrollerte eksamener, med henvisning til AI-utvalgets anbefaling om å fase ut hjemmeeksamen uten tilsyn. HVL har rundt 1000 rene nettstudenter. Nord peker på at muntlig eksamen med to sensorer koster mer, og finansieringen er ikke avklart.",
+          "hvorfor": "Endringen kan gjøre fleksibel etter- og videreutdanning mindre fleksibel for dem som tar den ved siden av jobb.",
+          "kategori": "Norge",
+          "viktighet": 2,
+          "dato": "2026-12-12",
+          "kilde": {
+            "navn": "Khrono",
+            "url": "https://www.khrono.no/na-ma-ogsa-nettstudenter-mote-opp-for-a-ta-eksamen/1107010"
+          },
+          "stikkord": [
+            "Eksamen",
+            "Kompetanse",
+            "Høyere utdanning"
+          ]
+        },
+        {
+          "id": "c014",
+          "nivaa": "kort",
+          "tittel": "Mistral slipper Mistral 5 Nano og Flash med åpne vekter",
+          "ingress": "Franske Mistral har sluppet forhåndsversjoner av Mistral 5 Nano og Flash via API og som åpne vekter. Nano har 95 milliarder parametere, hvorav 6,7 milliarder aktive, og kan kjøres på én H100. Flash koster 0,21 dollar per million input-tokens i API-et. Ytelsessammenligningene er Mistrals egne.",
+          "hvorfor": "Modeller med åpne vekter gir norske virksomheter flere alternativer når de vil drifte AI selv og ha kontroll over data.",
+          "kategori": "Modeller",
+          "viktighet": 2,
+          "dato": "2026-12-17",
+          "kilde": {
+            "navn": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          },
+          "stikkord": [
+            "Mistral",
+            "Europa",
+            "Språkmodeller"
+          ]
+        },
+        {
+          "id": "c017",
+          "nivaa": "kort",
+          "tittel": "Norge talte for 36 land i FN om kontroll med de mest avanserte AI-modellene",
+          "ingress": "Statssekretær Andreas Motzfeldt Kravik talte i FNs generalforsamling på vegne av 36 land til støtte for oppropet om kontroll med de mest avanserte AI-modellene, som Norge og Finland lanserte i september. Oppropet ber om testing før lansering, uavhengig evaluering, felles standarder og koordinert rapportering av alvorlige hendelser. Erklæringen er politisk og ikke bindende.",
+          "hvorfor": "Norge markerer seg internasjonalt i AI-styring, noe som kan påvirke norske posisjoner i kommende regulering.",
+          "kategori": "Norge",
+          "viktighet": 2,
+          "dato": "2026-12-15",
+          "kilde": {
+            "navn": "Norway's UN Mission (norway.no)",
+            "url": "https://www.norway.no/en/missions/un/statements/ga-responsible-ai-a-transformation-that-belongs-to-all/"
+          },
+          "stikkord": [
+            "FN",
+            "AI-sikkerhet",
+            "Finland"
+          ]
+        },
+        {
+          "id": "c007",
+          "nivaa": "kort",
+          "tittel": "Epoch AI: GPT-6 Astra løste seks åpne Erdős-problemer med ekstra regnekraft",
+          "ingress": "Epoch AI brukte rundt 4,5 millioner dollar, regnet i API-priser, på å kjøre OpenAIs GPT-6 Astra og GPT-6.2 Astra på 68 åpne Erdős-problemer, med opptil 32 ganger standardbudsjettet på 300 dollar per problem. Det ga seks løsninger uten tidligere publiserte svar, alle verifisert i Lean. Ifølge Epoch slo ett forsøk med GPT-6.2 Astra til 300 dollar det beste resultatet til forgjengeren med 32 ganger så stort budsjett.",
+          "hvorfor": "Studien, som bygger på Epochs egne tall, tyder på at både mer regnekraft og bedre modeller kan gi målbare forskningsresultater i matematikk.",
+          "kategori": "Forskning",
+          "viktighet": 1,
+          "dato": "2026-12-16",
+          "kilde": {
+            "navn": "Epoch AI",
+            "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
+          },
+          "stikkord": [
+            "Matematikk",
+            "OpenAI",
+            "Regnekraft"
           ]
         }
       ]
